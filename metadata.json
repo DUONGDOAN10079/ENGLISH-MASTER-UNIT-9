@@ -1,0 +1,6 @@
+{
+  "name": "ENGLISH MASTER GRADE 10 - UNIT 9",
+  "description": "Ứng dụng ôn tập tiếng Anh lớp 10 Unit 9: Protecting the Environment - Cô giáo Dương Đoàn với phân loại 3 mức độ nhận thức, hiệu ứng chúc mừng và phiếu kết quả học tập.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
